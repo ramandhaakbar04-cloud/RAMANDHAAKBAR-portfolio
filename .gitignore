@@ -1,0 +1,30 @@
+# Dependencies & Build Files
+node_modules/
+dist/
+build/
+*.lock
+
+# Environment Files
+.env
+.env.local
+.env.production.local
+
+# IDE & Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# Misc
+.cache/
+*.zip
+portfolio_RAMANDHAAKBAR_upload.zip
