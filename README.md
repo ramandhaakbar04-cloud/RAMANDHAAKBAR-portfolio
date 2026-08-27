@@ -1,112 +1,35 @@
-# Portfolio Ramandha Akbar
+PORTOFOLIO BUILD BY RAMANDHA AKBAR 
 
-Portfolio website yang simple dan modern. Dibuat pakai HTML, CSS, dan JavaScript untuk showcase project dan pengalaman kerja.
+ Saya mahasiswa dengan minat kuat di bidang teknologi, khususnya pengembangan web dan aplikasi. Saya senang mempelajari hal baru melalui praktik langsung — mulai dari membangun website menggunakan HTML, CSS, dan JavaScript. 
 
-## Apa yang ada di sini?
+ Saat ini saya sedang mencari kesempatan untuk menerapkan dan mengembangkan kemampuan tersebut melalui program PKL, agar dapat berkontribusi sekaligus belajar langsung dari lingkungan kerja profesional.
 
-- **Typewriter effect** - Judul role yang berubah-ubah otomatis
-- **Dark theme** - Design yang nyaman di mata
-- **Responsive design** - Terlihat bagus di semua ukuran device
-- **Smooth animations** - Efek scroll yang halus
-- **Scroll progress** - Progress bar di atas
-- **Fast & lightweight** - Pure HTML/CSS/JS tanpa framework berat
+SKILLS : 
 
-## Struktur folder
+. Pengembangan front-end dasar hingga menengah (HTML, CSS, JavaScript)
+. Familiar dengan proses deployment project, termasuk portofolio pribadi yang telah dipublikasikan secara online
+. Terbiasa belajar teknologi baru secara mandiri untuk terus mengembangkan kemampuan
 
-```
-├── index.html      - Struktur halaman
-├── style.css       - Styling & design
-├── script.js       - Fungsi interaktif
-├── .nojekyll       - Config GitHub Pages
-├── images/         - Foto dan gambar
-└── README.md       - File ini
-```
 
-## Cara edit & customize
 
-### Update informasi pribadi
+ Terima kasih telah meluangkan waktu untuk melihat profil ini. Saya terbuka untuk peluang kolaborasi maupun kesempatan magang/PKL ke depannya.
 
-Buka `index.html` dan ganti:
-- Nama dan judul/role
-- Bio/deskripsi di hero section
-- Timeline/pengalaman kerja
-- Daftar skills
-- Project yang pernah dikerjain
-- Contact info dan social media
 
-### Ganti warna
+website personal yang dibuat oleh RAMANDHA AKBAR ini bertujuan untuk mendapatkan interaksi kepada perusahaan dan pengguna 
+online serta dibentuk desain klasik retro.
 
-Di `style.css` cari `:root` dan ubah warna-warnanya:
+menggunakan aplikasi vs.code dan desain mandiri untuk representasi hasil yang memuaskan.
 
-```css
-:root {
-    --bg: #0B1120;           /* Warna background */
-    --text: #E7ECF5;         /* Warna text */
-    --accent: #F2A65A;       /* Warna tombol/highlight */
-    --accent-2: #5EEAD4;     /* Warna accent kedua */
-}
-```
+## Fitur
+- Tampilan responsive (mobile dan desktop)
+- Web bisa langsung di akses via mobile dan deskop pc 
+- Tombol khusus untuk kontak langsung
 
-### Ganti foto profil
-
-Replace file `images/profile-photo.jpg` dengan foto mu sendiri.
-
-### Tambah project baru
-
-Buka `index.html` di bagian Projects, copy section project yang ada terus ubah:
-- Foto project
-- Judul project
-- Deskripsi
-- Tech yang digunain
-
-## Fitur utama
-
-### 1. Typewriter Effect
-Judul role (Software Developer, Data Enthusiast, dsb) berubah otomatis. Bisa diubah di `script.js`:
-
-```javascript
-const roles = [
-    "Information Systems Student",
-    "Software Developer",
-    "Data Enthusiast",
-    "UI/UX Explorer"
-];
-```
-
-### 2. Scroll Animations
-Elemen otomatis muncul dengan animasi saat discroll. Fungsinya di `script.js` pakai Intersection Observer API.
-
-### 3. Responsive Design
-Udah tested di mobile, tablet, dan desktop. Breakpoints di 768px, 1024px, 1280px.
-
-### 4. Scroll Progress Bar
-Progress bar di atas halaman menunjukin posisi scroll. Fungsinya di `script.js`.
-
-### 5. Mobile Menu
-Menu mobile yang bisa dibuka/ditutup dengan tombol hamburger.
-
-## Deploy ke internet
-
-### GitHub Pages (gratis & paling mudah)
-
-1. Push kode ke GitHub
-2. Settings → Pages
-3. Source: Deploy from a branch
-4. Branch: main, Folder: /(root)
-5. Save
-6. Tunggu 1-2 menit, selesai!
-
-Hasilnya: `https://username.github.io/repository-name`
-
-### Hosting lain
-
-Bisa juga deploy ke:
-- Netlify (drag & drop)
-- Vercel (connect GitHub)
-- Cloudflare Pages
-- Firebase Hosting
-
-Semua gratis untuk static site.
+## Teknologi
+- HTML
+- CSS
+- 
+- JavaScript
 
 ## Contact
 
