@@ -1,14 +1,29 @@
 # Portfolio Ramandha Akbar
 
-Portfolio website yang simple dan modern. Dibuat pakai HTML, CSS, dan JavaScript untuk showcase project dan pengalaman kerja.
+Website portfolio personal yang dibuat untuk showcase kemampuan dan pengalaman kerja. Dirancang dengan dark theme modern untuk memberikan interaksi yang baik dengan perusahaan dan pengguna online.
 
-## Apa yang ada di sini?
+## Tentang
 
+Saya mahasiswa semester 5 Sistem Informasi dengan minat kuat di bidang teknologi, khususnya pengembangan web dan aplikasi. Senang mempelajari hal baru melalui praktik langsung — mulai dari membangun website menggunakan HTML, CSS, dan JavaScript.
+
+Saat ini sedang mencari kesempatan untuk menerapkan dan mengembangkan kemampuan melalui program magang/PKL di perusahaan yang tepat.
+
+### Skills yang saya miliki
+
+- Front-end development dasar hingga menengah (HTML, CSS, JavaScript)
+- Familiar dengan proses deployment project online
+- Terbiasa belajar teknologi baru secara mandiri
+- Menggunakan VS Code untuk development
+
+## Fitur
+
+- **Responsive design** - Terlihat bagus di mobile dan desktop
 - **Typewriter effect** - Judul role yang berubah-ubah otomatis
-- **Dark theme** - Design yang nyaman di mata
-- **Responsive design** - Terlihat bagus di semua ukuran device
-- **Smooth animations** - Efek scroll yang halus
-- **Scroll progress** - Progress bar di atas
+- **Dark theme** - Design yang nyaman di mata dan modern
+- **Smooth animations** - Efek scroll yang halus saat navigation
+- **Scroll progress bar** - Visual progress indicator di atas halaman
+- **Mobile menu** - Tombol hamburger untuk navigasi mobile
+- **Contact buttons** - Tombol langsung untuk email & WhatsApp
 - **Fast & lightweight** - Pure HTML/CSS/JS tanpa framework berat
 
 ## Struktur folder
@@ -77,13 +92,23 @@ const roles = [
 Elemen otomatis muncul dengan animasi saat discroll. Fungsinya di `script.js` pakai Intersection Observer API.
 
 ### 3. Responsive Design
-Udah tested di mobile, tablet, dan desktop. Breakpoints di 768px, 1024px, 1280px.
+Udah tested di mobile, tablet, dan desktop. Breakpoints di 768px, 1024px, 1280px. Desain yang sama baiknya di berbagai ukuran layar.
 
 ### 4. Scroll Progress Bar
 Progress bar di atas halaman menunjukin posisi scroll. Fungsinya di `script.js`.
 
 ### 5. Mobile Menu
-Menu mobile yang bisa dibuka/ditutup dengan tombol hamburger.
+Menu mobile yang bisa dibuka/ditutup dengan tombol hamburger. Navigasi yang friendly untuk mobile users.
+
+### 6. Direct Contact
+Tombol kontak langsung ke email dan WhatsApp untuk memudahkan perusahaan/user yang tertarik menghubungi.
+
+## Teknologi yang digunakan
+
+- **HTML** - Struktur halaman
+- **CSS** - Styling & responsive design  
+- **JavaScript** - Interaktif & animations
+- **VS Code** - Text editor untuk development
 
 ## Deploy ke internet
 
