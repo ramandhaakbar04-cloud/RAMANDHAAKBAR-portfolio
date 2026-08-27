@@ -1,41 +1,33 @@
-# Portfolio Ramandha Akbar
+# PORTOFOLIO BUILD BY RAMANDHA AKBAR
 
-Website portfolio personal yang dibuat untuk showcase kemampuan dan pengalaman kerja. Dirancang dengan dark theme modern untuk memberikan interaksi yang baik dengan perusahaan dan pengguna online.
+Saya mahasiswa dengan minat kuat di bidang teknologi, khususnya pengembangan web dan aplikasi. Saya senang mempelajari hal baru melalui praktik langsung — mulai dari membangun website menggunakan HTML, CSS, dan JavaScript.
 
-## Tentang
+Saat ini saya sedang mencari kesempatan untuk menerapkan dan mengembangkan kemampuan tersebut melalui program magang, agar dapat berkontribusi sekaligus belajar langsung dari lingkungan kerja profesional.
 
-Saya mahasiswa semester 5 Sistem Informasi dengan minat kuat di bidang teknologi, khususnya pengembangan web dan aplikasi. Senang mempelajari hal baru melalui praktik langsung — mulai dari membangun website menggunakan HTML, CSS, dan JavaScript.
+## Skills
 
-Saat ini sedang mencari kesempatan untuk menerapkan dan mengembangkan kemampuan melalui program magang/PKL di perusahaan yang tepat.
+- Pengembangan front-end dasar hingga menengah (HTML, CSS, JavaScript)
+- Familiar dengan proses deployment project, termasuk portofolio pribadi yang telah dipublikasikan secara online
+- Terbiasa belajar teknologi baru secara mandiri untuk terus mengembangkan kemampuan
 
-### Skills yang saya miliki
+Website personal ini dibuat untuk mendapatkan interaksi dengan perusahaan dan pengguna online. Menggunakan aplikasi VS Code dan desain mandiri untuk hasil yang memuaskan.
 
-- Front-end development dasar hingga menengah (HTML, CSS, JavaScript)
-- Familiar dengan proses deployment project online
-- Terbiasa belajar teknologi baru secara mandiri
-- Menggunakan VS Code untuk development
+Terima kasih telah meluangkan waktu untuk melihat profil ini. Saya terbuka untuk peluang kolaborasi maupun kesempatan magang ke depannya.
 
 ## Fitur
 
-- **Responsive design** - Terlihat bagus di mobile dan desktop
-- **Typewriter effect** - Judul role yang berubah-ubah otomatis
-- **Dark theme** - Design yang nyaman di mata dan modern
-- **Smooth animations** - Efek scroll yang halus saat navigation
-- **Scroll progress bar** - Visual progress indicator di atas halaman
-- **Mobile menu** - Tombol hamburger untuk navigasi mobile
-- **Contact buttons** - Tombol langsung untuk email & WhatsApp
-- **Fast & lightweight** - Pure HTML/CSS/JS tanpa framework berat
+- Tampilan responsive (mobile dan desktop)
+- Web bisa langsung diakses via mobile dan desktop PC
+- Tombol khusus untuk kontak langsung
+- Scroll progress indicator
+- Smooth animations saat navigation
+- Dark theme yang modern dan nyaman
 
-## Struktur folder
+## Teknologi
 
-```
-├── index.html      - Struktur halaman
-├── style.css       - Styling & design
-├── script.js       - Fungsi interaktif
-├── .nojekyll       - Config GitHub Pages
-├── images/         - Foto dan gambar
-└── README.md       - File ini
-```
+- HTML
+- CSS
+- JavaScript
 
 ## Cara edit & customize
 
@@ -102,13 +94,6 @@ Menu mobile yang bisa dibuka/ditutup dengan tombol hamburger. Navigasi yang frie
 
 ### 6. Direct Contact
 Tombol kontak langsung ke email dan WhatsApp untuk memudahkan perusahaan/user yang tertarik menghubungi.
-
-## Teknologi yang digunakan
-
-- **HTML** - Struktur halaman
-- **CSS** - Styling & responsive design  
-- **JavaScript** - Interaktif & animations
-- **VS Code** - Text editor untuk development
 
 ## Deploy ke internet
 
